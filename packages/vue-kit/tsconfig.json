@@ -15,8 +15,5 @@
       "@/*": ["./src/*"]
     }
   },
-  "vueCompilerOptions": {
-    "strictTemplates": true
-  },
   "include": ["src/**/*", "types"]
 }

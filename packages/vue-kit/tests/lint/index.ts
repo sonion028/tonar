@@ -101,7 +101,6 @@ export function lint_probe_vue_no_deprecated_props_default_this() {
   defineComponent({
     props: {
       value: {
-        // @ts-expect-error undefined: 探针故意违反 lint 规则，此类型错误为预期
         default() {
           // @ts-expect-error undefined: 探针故意违反 lint 规则，此类型错误为预期
           return this.other;

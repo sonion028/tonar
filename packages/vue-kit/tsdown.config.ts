@@ -14,5 +14,15 @@ export default createTsdownConfig(
     },
   },
   // 仅生成类型声明文件，不需要 Vue 插件
-  { 1: { dts: { emitDtsOnly: true, vue: true }, plugins: [] } }
+  {
+    1: {
+      tsconfig: 'tsconfig.vue.json',
+      dts: {
+        dtsOnly: true,
+        generator: 'tsgo',
+        tsgo: { runExternalCode: true },
+      },
+      plugins: [],
+    },
+  }
 );
